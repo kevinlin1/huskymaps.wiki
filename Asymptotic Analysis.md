@@ -38,10 +38,14 @@ int a = 4 * 6;
 int b = 9 * (a - 24) / (8 - 7);
 ```
 
+<details>
+<summary><strong>How many steps are needed to run these two lines of Java code?</strong></summary>
+
 1. The first assignment to `a` takes one step (1) to compute `4 * 6` and another step (2) to assign the result to the variable `a`.
 1. The second assignment to `b` takes one step (1) to compute `a - 24`, another step (2) to compute `9 * (a - 24)`, another step (3) to compute `8 - 7`, another step (4) to compute `9 * (a - 24) / (8 - 7)`, and a final step (5) to assign the result to the variable `b`.
 
 In total, these two lines of code take 7 steps for the computer to run. The first goal of runtime analysis was to produce a _predictive_ description of the runtime of an algorithm, but in this example, there's not much to predict: the two assignment statements always take precisely 7 steps.
+</details>
 
 `indexOf` is different: it has a loop and an `if` statement that depends on the values in the `A` compared to the `target`. **How do we model the number of steps it takes to run an algorithm _in general_?** Here are two factors that can affect the number of steps to compute `indexOf`.
 
