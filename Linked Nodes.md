@@ -79,8 +79,6 @@ Let's reason about this one subexpression at a time.
 1. `n1.next.next.value` evaluates to 3, the value stored in `n3`.
 </details>
 
-### Encapsulation
-
 Where do we write the `add`, `remove`, `size`, and `toString` methods? If each `Node` stores a single element's value, how do we refer to all the elements? We need a `LinkedList` class that **encapsulates** all the `Node` objects by bundling together all the data with the methods for operating on all of it.
 
 ```java
