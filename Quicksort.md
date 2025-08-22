@@ -31,9 +31,9 @@ Partitioning an array around a pivot element in quicksort is like selecting a ro
 
 [![Single-pivot quicksort video screencapture](https://img.youtube.com/vi/9NEzYoZmM3Y/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/9NEzYoZmM3Y)
 
-![Quicksort correspondence to binary search trees](quicksort-bst.svg)
+On the left side of the following picture, quicksort always chooses the leftmost element as the pivot element and uses an ideal partitioning that maintains the relative order of the remaining elements. On the right side of the following picture, the binary search tree represents the result of inserting each element in the input order given by the array.
 
-On the left side of the picture, quicksort always chooses the leftmost element as the pivot element and uses an ideal partitioning that maintains the relative order of the remaining elements. On the right side of the picture, the binary search tree represents the result of inserting each element in the input order given by the array.
+![Quicksort correspondence to binary search trees](quicksort-bst.svg)
 
 > [!important]
 > Open the VisuAlgo module on [**sorting algorithms**](https://visualgo.net/en/sorting). Press `Esc` to exit the e-Lecture Mode, and choose **QUI** from the top navigation bar to switch to quicksort. Run the sorting algorithm using **Sort** from the bottom left menu. Note that the visualization does not use an ideal partitioning algorithm for quicksort.
