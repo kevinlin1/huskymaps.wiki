@@ -17,7 +17,7 @@ Timsort is also an _adaptive sort_ that changes behavior depending on the input 
 
 Quicksort relies on the idea of recursively partitioning an array around a pivot element, `data[i]`. Watch the following video through the end.
 
-[![Partitioning video screencapture](https://img.youtube.com/vi/Z8G5oWSCQjU/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/Z8G5oWSCQjU?start=9)
+[![Partitioning video screencapture](https://img.youtube.com/vi_webp/Z8G5oWSCQjU/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/Z8G5oWSCQjU?start=9)
 
 A **partitioning** an array around the pivot element $p$ rearranges all elements according to the following order (ignoring the case of equality for now):
 
@@ -29,7 +29,7 @@ A **partitioning** an array around the pivot element $p$ rearranges all elements
 
 Partitioning an array around a pivot element in quicksort is like selecting a root element in a binary search tree. All the elements in the left subtree will be less than the root element, and all the elements in the right subtree will be greater than the root element. Watch the complete video.
 
-[![Single-pivot quicksort video screencapture](https://img.youtube.com/vi/9NEzYoZmM3Y/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/9NEzYoZmM3Y)
+[![Single-pivot quicksort video screencapture](https://img.youtube.com/vi_webp/9NEzYoZmM3Y/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/9NEzYoZmM3Y)
 
 On the left side of the following picture, quicksort always chooses the leftmost element as the pivot element and uses an ideal partitioning that maintains the relative order of the remaining elements. On the right side of the following picture, the binary search tree represents the result of inserting each element in the input order given by the array.
 

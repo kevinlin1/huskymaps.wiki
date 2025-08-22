@@ -41,7 +41,7 @@ The `sink` (percolate down) private helper method repeatedly swaps the current n
 
 In practice, the main advantage of using a binary heap to implement a priority queue is due to a way that we can represent the tree using an array for improved memory locality and better caching effects. In practice, binary heaps are always represented as arrays—it's the default that other programmers will assume when talking about binary heaps. Watch the following video through the 6:46 mark.
 
-[![Heap array representation video screencapture](https://img.youtube.com/vi/3ThF4vKz-Gg/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/3ThF4vKz-Gg?start=50&end=406)
+[![Heap array representation video screencapture](https://img.youtube.com/vi_webp/3ThF4vKz-Gg/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/3ThF4vKz-Gg?start=50&end=406)
 
 The node representation that we've been discussing so far explicitly maintains tree structure through a hierarchy of parent-to-child references. The new array representation implicitly maintains tree structure through a mapping between array indices and tree location so that we can move up (to the parents) and down (to the  children) using integer arithmetic.
 

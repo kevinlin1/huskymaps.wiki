@@ -6,7 +6,7 @@ In Java, `TreeSet` is the standard implementation of a set that uses a self-bala
 
 Before we introduce red-black trees formally, we'll first need a way to reorganize elements in a binary search tree. Depending on the order elements are inserted into the tree, there are many different ways to construct a binary search tree containing the same set of elements. But insertion order is not the only way to build different configurations of the same set of elements. We can change the structure of a binary tree through **rotation**. Watch the following through the end.
 
-[![Tree rotation video screencapture](https://img.youtube.com/vi/kkd8d0QhiQ0/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/kkd8d0QhiQ0?start=202)
+[![Tree rotation video screencapture](https://img.youtube.com/vi_webp/kkd8d0QhiQ0/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/kkd8d0QhiQ0?start=202)
 
 Each rotation makes a local adjustment to the tree. Sometimes, this local adjustment increases the height of the tree; other times, it decreases the height of the tree; and in yet other times the overall height of the tree might not change at all. However, rotations always respect the binary search tree invariant. Elements that are ordered between **B** and **D** in the example below stay ordered after a rotation.
 
@@ -49,7 +49,7 @@ We now have a complete binary search tree representation for any 2–3 tree. The
 
 Converting from 2–3 trees to left-leaning BSTs is not too bad. But the opposite is not so easy! In the slides above, it's hard to tell that **d** and **f** are the two nodes that are connected in the 2–3 tree. This is also hard to do in code, so we can introduce an extra field to indicate whether an edge is part of a 2-node or a 3-node in the original 2–3 tree. Watch the following video through the end.
 
-[![Left-leaning red-black tree video screencapture](https://img.youtube.com/vi/q7sfCkdrtEs/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/q7sfCkdrtEs?start=217)
+[![Left-leaning red-black tree video screencapture](https://img.youtube.com/vi_webp/q7sfCkdrtEs/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/q7sfCkdrtEs?start=217)
 
 A **left-leaning red-black (LLRB) tree** is a left-leaning BSTs where each node also keeps track of the color (red or black) to its parent edge where edges representing a pair of keys in a 3-node are colored red.
 
@@ -63,7 +63,7 @@ This red edge makes it easy to convert between a LLRB tree to its _corresponding
 
 One-to-one correspondence enables a powerful way of thinking about LLRB tree operations. In any situation, we can always ask: **What would a 2–3 tree do?** Watch the complete video.
 
-[![What would a 2–3 tree do? video screencapture](https://img.youtube.com/vi/GjTDBrB7QV4/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/GjTDBrB7QV4)
+[![What would a 2–3 tree do? video screencapture](https://img.youtube.com/vi_webp/GjTDBrB7QV4/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/GjTDBrB7QV4)
 
 > [!important]
 > Review the [**Red-Black BST Demo**](https://www.cs.princeton.edu/courses/archive/spring23/cos226/demos/33DemoRedBlackBST/index.html), which visualizes the procedure for adding several elements to a LLRB tree. Nodes are recursively added to the LLRB tree as new leaf nodes just like in a binary search tree.

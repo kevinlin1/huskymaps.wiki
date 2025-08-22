@@ -26,11 +26,11 @@ The **ternary search tree** (TST) is a specialized data structure designed for s
 
 Are tries actually more efficient than binary search trees in practice? Watch the following video through the end.
 
-[![Memory and caching video screencapture](https://img.youtube.com/vi/rhSySpkKD9I/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/rhSySpkKD9I?start=652)
+[![Memory and caching video screencapture](https://img.youtube.com/vi_webp/rhSySpkKD9I/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/rhSySpkKD9I?start=652)
 
 One limitation of asymptotic analysis is that it doesn't help us understand how computer hardware actually runs a program. In asymptotic analysis, we assume that each individual operation takes about the same time. Although each operation in a real computer might take constant time, there can still be some dramatic differences when running a program on real computer hardware. Watch the complete video.
 
-[![Memory and caching video screencapture](https://img.youtube.com/vi/QmUYOVuxtWo/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/QmUYOVuxtWo)
+[![Memory and caching video screencapture](https://img.youtube.com/vi_webp/QmUYOVuxtWo/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/QmUYOVuxtWo)
 
 There are 3 key components to take away from the memory hierarchy.
 

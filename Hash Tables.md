@@ -6,7 +6,7 @@ But it turns out that we can do even better by studying Java's `HashSet` and `Ha
 
 Unlike linked lists, indexing into any position in an array is a constant time operation. `DataIndexedIntegerSet` uses this idea of an array to implement a set of integers. It maintains a `boolean[] present` of length 2 billion, one index for almost every non-negative integer. The boolean value stored at each index `present[x]` represents whether or not the integer `x` is in the set. Watch the complete video.
 
-[![Data-indexed integer set video screencapture](https://img.youtube.com/vi/rSqSlu8sEkI/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/rSqSlu8sEkI)
+[![Data-indexed integer set video screencapture](https://img.youtube.com/vi_webp/rSqSlu8sEkI/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/rSqSlu8sEkI)
 
 While this implementation is simple and fast, it takes a lot of memory to store the 2-billion length `present` array—and it doesn't even work with negative integers or other data types. How might we generalize this concept to support strings?
 
@@ -54,11 +54,11 @@ So long as we pick a base that's at least 26, this hash function is guaranteed t
 
 In practice, collisions are unavoidable. Instead of trying to avoid collisions by assigning a unique number to each element, **separate chaining hash tables** handle collisions by replacing the `boolean[] present` with an array of _buckets_, where each _bucket_ can store zero or more elements. Watch the following two videos.
 
-[![Hashing collision handling video screencapture](https://img.youtube.com/vi/ix2frc8dHbw/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/ix2frc8dHbw)
+[![Hashing collision handling video screencapture](https://img.youtube.com/vi_webp/ix2frc8dHbw/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/ix2frc8dHbw)
 
 Since separate chaining addresses collisions, we can now use smaller arrays. Instead of directly using the hash code as the index into the array, take the modulus of the hash code to compute an index into the array.
 
-[![Separate chaining hash tables video screencapture](https://img.youtube.com/vi/5caI6XD_YLA/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/5caI6XD_YLA)
+[![Separate chaining hash tables video screencapture](https://img.youtube.com/vi_webp/5caI6XD_YLA/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/5caI6XD_YLA)
 
 Separate chaining turns the process from a single step to multiple steps:
 
@@ -71,7 +71,7 @@ Separate chaining turns the process from a single step to multiple steps:
 
 Separate chaining comes with a cost. The worst case runtime for adding, removing, or finding an item is now in $\Theta(Q)$ where $Q$ is the size of the largest bucket.
 
-[![Hash table runtime video screencapture](https://img.youtube.com/vi/KHHi_LVjDLs/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/KHHi_LVjDLs)
+[![Hash table runtime video screencapture](https://img.youtube.com/vi_webp/KHHi_LVjDLs/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/KHHi_LVjDLs)
 
 In general, the runtime of a separate chaining hash table is determined by a number of factors. We'll often need to ask a couple of questions about the hash function and the hash table before we can properly analyze or predict the data structure performance.
 

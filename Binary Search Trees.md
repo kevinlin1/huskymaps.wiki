@@ -28,7 +28,7 @@ The runtime of binary search tree methods depend on the **height** of the tree, 
 
 Watch the following video through the 7:41 mark.
 
-[![Binary search trees video screencapture](https://img.youtube.com/vi/0SCtnf84QrI/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/0SCtnf84QrI?start=15&end=461)
+[![Binary search trees video screencapture](https://img.youtube.com/vi_webp/0SCtnf84QrI/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/0SCtnf84QrI?start=15&end=461)
 
 But our asymptotic analysis of binary search trees ignores one potentially important cost: the time it takes to compare two strings by calling `compareTo`. We've assumed that the time it takes to compare any two elements is always constant and not a factor in the asymptotic runtime analysis. In a computer, characters are represented as numbers: the character 'a' has the numeric value 97, for example. Computers can compare these the numeric values for each character using the `<`, `==`, and `>` operators in constant time.
 

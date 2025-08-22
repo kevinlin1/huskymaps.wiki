@@ -38,7 +38,7 @@ Data is a key part of affordance analysis. But you might have noticed that your 
 
 Technologies that benefit some people can harm others. Batya Friedman, a Professor in the iSchool and one of the inventors of the method, surfaces this in a value scenario for *SafetyNet*, an imaginary service that helps people avoid "unsafe" areas. Watch the following video through the 21:27 mark.
 
-[![Value sensitive design video screencapture](https://img.youtube.com/vi/6HPgN050DIw/sddefault.jpg)](https://www.youtube-nocookie.com/embed/6HPgN050DIw?start=1897&end2127)
+[![Value sensitive design video screencapture](https://img.youtube.com/vi_webp/6HPgN050DIw/sddefault.webp)](https://www.youtube-nocookie.com/embed/6HPgN050DIw?start=1897&end2127)
 
 This _SafetyNet_ value scenario imagines what the future could hold for different peoples and how the introduction of a technology changes how people behave. Batya's value scenario highlights several different perspectives in evaluating a system by:
 

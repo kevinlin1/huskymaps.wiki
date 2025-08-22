@@ -1,12 +1,12 @@
 Binary search trees aimed to address the linear-time worst case for adding or removing elements from a sorted array set. Yet we now know that binary search trees not only fail to improve on this worst case runtime, but can also degrade performance on methods like `contains` that were much faster when we performed a binary search on a sorted array. Watch the following video through to the end.
 
-[![Binary search tree analysis video screencapture](https://img.youtube.com/vi/yz850zzjrHQ/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/yz850zzjrHQ?start=220)
+[![Binary search tree analysis video screencapture](https://img.youtube.com/vi_webp/yz850zzjrHQ/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/yz850zzjrHQ?start=220)
 
 To realize the promise of a more efficient tree data structure, we need stronger invariants that ensure the tree never becomes unbalanced. **How does a binary search tree become unbalanced?** One explanation is that unbalanced growth occurs when adding an element (a new leaf node) _unevenly increases_ the height of the tree. For example, when elements are added in ascending order to a binary search tree, the overall height of the tree increases because the height of only the right child increases.
 
 Given that creating new leaves can lead to unbalanced growth, 2-3 trees avoid creating new leaf nodes entirely. Instead, the nodes of a 2-3 tree can expand to fit more than one key (element) so new elements can be added by fitting them into existing nodes rather than creating new leaves. If new leaf nodes are never created, the tree can never become unbalanced! Watch the following video through the 6:58 mark.
 
-[![2-3 search tree video screencapture](https://img.youtube.com/vi/-ECGVvUHA5c/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/-ECGVvUHA5c?start=12&end=418)
+[![2-3 search tree video screencapture](https://img.youtube.com/vi_webp/-ECGVvUHA5c/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/-ECGVvUHA5c?start=12&end=418)
 
 The **2-3 search tree** (often shortened to just "2-3 tree") is a _self-balancing_ search tree designed to ensure a logarithmic-height tree no matter the order that elements are added to the data structure. Whereas each node in a binary search tree can only contain a single key per node, the nodes of a 2-3 tree can be either:
 

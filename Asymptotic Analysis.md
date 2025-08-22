@@ -85,7 +85,7 @@ Orders of growth help us compare runtime in terms of words like _constant_, _lin
 
 Asymptotic notation provides precise, mathematical shorthand for orders of growth. Watch the video below until the 4-minute mark.
 
-[![Big-Theta: Formal Definition video screencapture](https://img.youtube.com/vi/CGdubALgQw4/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/CGdubALgQw4?start=4&end=240)
+[![Big-Theta: Formal Definition video screencapture](https://img.youtube.com/vi_webp/CGdubALgQw4/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/CGdubALgQw4?start=4&end=240)
 
 Consider this graph that depicts three functions of $N$.
 

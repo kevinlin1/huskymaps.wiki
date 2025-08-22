@@ -32,7 +32,7 @@ However, if our array is _sorted_, then returning whether there are duplicates i
 
 But data doesn't always come to us in a pre-sorted form. How do we rearrange into order an array of elements? Watch the clip below through the 18:19 mark.
 
-[![Types of sorts video screencapture](https://img.youtube.com/vi/i2bdV3WfulE/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/i2bdV3WfulE?start=618&end=1099)
+[![Types of sorts video screencapture](https://img.youtube.com/vi_webp/i2bdV3WfulE/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/i2bdV3WfulE?start=618&end=1099)
 
 ## Sorting and stability
 
@@ -72,7 +72,7 @@ A sort is **stable** if it preserves the original order of equivalent keys. Stab
 
 So how do we sort an array? In this lesson, we'll introduce two iterative sorting algorithms: selection sort and insertion sort. Watch the complete video below.
 
-[![Sorting stability video screencapture](https://img.youtube.com/vi/NLZHTAXcfpM/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/NLZHTAXcfpM)
+[![Sorting stability video screencapture](https://img.youtube.com/vi_webp/NLZHTAXcfpM/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/NLZHTAXcfpM)
 
 ## Selection sort
 

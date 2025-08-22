@@ -12,7 +12,7 @@ Merge sort is a recursive sorting algorithm that can be described as follows.
 
 Watch the following video through the 5:39 mark.
 
-[![Merge sort video screencapture](https://img.youtube.com/vi/Ns7tGNbtvV4/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/Ns7tGNbtvV4?start=78&end=519)
+[![Merge sort video screencapture](https://img.youtube.com/vi_webp/Ns7tGNbtvV4/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/Ns7tGNbtvV4?start=78&end=519)
 
 The recurrence relation for the runtime of merge sort can be given as $T(N) = T(N / 2) + T(N / 2) + N + 1$. The first recursive call to $T(N / 2)$ represents the time it takes to merge sort the left half while the second call represents the time it takes to merge sort the right half. But we could also state it more simply as just $T(N) = 2T(N / 2) + N$ because the runtime is the same regardless of which half we're discussing.
 
