@@ -2,9 +2,9 @@
 
 A **linear time algorithm** like worst case sequential search might have the following real-world runtimes.
 
-- When $N = 1 million$, about 1 second.
-- When $N = 10 million$, about 10 seconds.
-- When $N = 100 million$, about 100 seconds.
+- When $N$ = 1 million, about 1 second.
+- When $N$ = 10 million, about 10 seconds.
+- When $N$ = 100 million, about 100 seconds.
 
 Imagine how differently we would interact with technologies if search results took 100 or more seconds to process. Sorting elements is one way to enable more efficient searching.
 
@@ -47,9 +47,9 @@ This is the definition of the **base-2 logarithm**, often written as either $\lo
 
 How long would a logarithmic time algorithm take to process large amounts of data? Let's compute the base-2 logarithm for big data.
 
-- The base-2 logarithm of $N = 1 million$ is about 20.
-- The base-2 logarithm of $N = 10 million$ is about 23.
-- The base-2 logarithm of $N = 100 million$ is about 27.
+- The base-2 logarithm of $N$ = 1 million is about 20.
+- The base-2 logarithm of $N$ = 10 million is about 23.
+- The base-2 logarithm of $N$ = 100 million is about 27.
 
 ## Recurrences
 
