@@ -16,7 +16,7 @@ The **2-3 search tree** (often shortened to just "2-3 tree") is a _self-balancin
 <details>
 <summary><strong>If we allowed 4-nodes, how many keys and non-null children would they have?</strong></summary>
 
-A 2-3 tree doesn't contain 4-nodes. But if it did, it could have exactly 3 keys and 4 non-null children. The number of non-null children in each node is always one greater than the number of keys because the keys serve as dividers in the search process. For example, in binary search, the middle element exactly splits the left part from the right part. This corresponds to a 2-node: 1 key with 2 non-null children. If we have 2 keys, then we must have 3 non-null children---a 3-node! If we have 3 keys, then we must have 4 non-null children.
+A 2-3 tree doesn't contain 4-nodes. But if it did, it could have exactly 3 keys and 4 non-null children. The number of non-null children in each node is always one greater than the number of keys because the keys serve as dividers in the search process. For example, in binary search, the middle element exactly splits the left part from the right part. This corresponds to a 2-node: 1 key with 2 non-null children. If we have 2 keys, then we must have 3 non-null children—a 3-node! If we have 3 keys, then we must have 4 non-null children.
 </details>
 
 This definition forbids nodes that have just 1 non-null child. A 2-3 tree ensures that all nodes have either 2 or 3 non-null children so that the height will always be balanced between the left and right sides for every subtree! Furthermore, because height is added evenly to all children, all leaf nodes in a 2-3 tree are the same distance from the overall root.
