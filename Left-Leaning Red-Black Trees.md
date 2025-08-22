@@ -45,7 +45,7 @@ We now have a complete binary search tree representation for any 2–3 tree. The
 - Otherwise, the node is a 3-node, so represent it with 2 binary tree nodes with a left-leaning "glue" edge.
 
 > [!important]
-> Review the slides on [**converting 2–3 trees**](https://docs.google.com/presentation/d/e/2PACX-1vTl2zOUnaGhELE38k29HpJOYXvYGiwKBl0XGE-fSyqIiR3qvcJOEwabqvYMEaLD_SlmNG0OMjHuhEGd/pub) to see these rules in action.
+> Review the slides on how to [**Convert 2–3 Trees**](https://docs.google.com/presentation/d/e/2PACX-1vTl2zOUnaGhELE38k29HpJOYXvYGiwKBl0XGE-fSyqIiR3qvcJOEwabqvYMEaLD_SlmNG0OMjHuhEGd/pub) to see these rules in action.
 
 Converting from 2–3 trees to left-leaning BSTs is not too bad. But the opposite is not so easy! In the slides above, it's hard to tell that **d** and **f** are the two nodes that are connected in the 2–3 tree. This is also hard to do in code, so we can introduce an extra field to indicate whether an edge is part of a 2-node or a 3-node in the original 2–3 tree. Watch the following video through the end.
 
@@ -66,7 +66,7 @@ One-to-one correspondence enables a powerful way of thinking about LLRB tree ope
 [![What would a 2–3 tree do? video screencapture](https://img.youtube.com/vi/GjTDBrB7QV4/maxresdefault.jpg)](https://www.youtube-nocookie.com/embed/GjTDBrB7QV4)
 
 > [!important]
-> Review the [**red-black BST demo**](https://www.cs.princeton.edu/courses/archive/spring23/cos226/demos/33DemoRedBlackBST/index.html), which visualizes the procedure for adding several elements to a LLRB tree. Nodes are recursively added to the LLRB tree as new leaf nodes just like in a binary search tree.
+> Review the [**Red-Black BST Demo**](https://www.cs.princeton.edu/courses/archive/spring23/cos226/demos/33DemoRedBlackBST/index.html), which visualizes the procedure for adding several elements to a LLRB tree. Nodes are recursively added to the LLRB tree as new leaf nodes just like in a binary search tree.
 
 <details>
 <summary><strong>If a 2–3 tree splits to maintain balance, how does a LLRB tree maintain balance?</strong></summary>
