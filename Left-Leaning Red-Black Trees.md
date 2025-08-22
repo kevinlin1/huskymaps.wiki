@@ -28,7 +28,7 @@ Given a particular node in a tree, we can either rotate it to the left or to the
 <details>
 <summary><strong>Since our goal is to develop a self-balancing binary search tree, are there certain 2–3 trees that are already valid binary search trees?</strong></summary>
 
-Yes, 2–3 trees that only contain 2-nodes (nodes with 1 key and 2 children) are already valid binary search trees. Our challenge is to determine how to represent 3-nodes (nodes with 2 keys and 3 children) in a binary search tree.
+Yes, 2–3 trees that only contain 2-nodes (nodes with 1 key and 2 non-null children) are already valid binary search trees. Our challenge is to determine how to represent 3-nodes (nodes with 2 keys and 3 non-null children) in a binary search tree.
 </details>
 
 ## Definitions
