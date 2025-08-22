@@ -100,7 +100,7 @@ Initially, `size` is 0. But, when we call `add`, the `size` is incremented by 1 
 This approach avoids creating a new array each time we need to add an element, though this particular implementation is limited to just 10 elements. The actual Java implementation of the `ArrayList` class contains a little more code to create a new array double the current capacity when more space is needed, which is why we call this data structure the **dynamic array**.
 
 <details>
-<summary><strong>Why would it be incorrect to implement size by returning the length of elementData?</strong></summary>
+<summary><strong>Why would it be incorrect to implement size by returning the length of <code>elementData</code>?</strong></summary>
 
 In this second approach, the `elementData` is no longer exactly what the client sees, so the length of `elementData` is not the same as the size of the list. Instead, the `elementData` array will usually contain a lot of empty spaces that won't be filled until the client adds elements to the list.
 </details>
