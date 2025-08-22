@@ -28,7 +28,7 @@ else
 ```
 
 <details>
-<summary><strong>If 3 elements have 6 permutations (potential arrangements), how many permutations are there for 4 elements?</strong></summary>
+<summary><strong>If 3 elements have 6 permutations, how many permutations are there for 4 elements?</strong></summary>
 
 For each of the 6 permutations in `a`, `b`, `c`, we can insert the element `d` before, in-between, or after each element. For example, if we consider the permutation `{a, b, c}`, we can insert d in 4 different places: `{d, a, b, c}`, `{a, d, b, c}`, `{a, b, d, c}`, and `{a, b, c, d}`. Ultimately, we take the 6 permutations we had for 3 elements and multiply by 4 to get 24 total permutations for 4 elements. More generally, the number of permutations can be described using the factorial function.
 </details>
@@ -68,7 +68,7 @@ To address this issue, we can take inspiration from tries. Just as tries divided
 > Open the VisuAlgo module on [**sorting algorithms**](https://visualgo.net/en/sorting). Press `Esc` to exit the e-Lecture Mode, and choose **RAD** from the top navigation bar to switch to an LSD radix sort. Run the sorting algorithm using **Sort** from the bottom left menu.
 
 <details>
-<summary><strong>If a trie is like MSD radix sort, what would a TST be like?</strong></summary>
+<summary><strong>If a trie is like MSD radix sort, what sort would a ternary search tree be like?</strong></summary>
 
 A ternary search tree combines elements of tries with binary search trees. We learned that quicksort is like a binary search tree. Combining these two ideas gets us **3-way radix quicksort**, which is a radix sort that works like a ternary search tree.
 
