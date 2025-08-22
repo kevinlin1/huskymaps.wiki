@@ -96,11 +96,11 @@ The x-axis represents the size of the input, $N$. The y-axis represents the mode
 This graph depicts:
 
 1. The top blue function depicts $5N^2$.
-1. The middle red function depicts $40 sin(N) + 4N^2$.
+1. The middle red function depicts $40 \sin(N) + 4N^2$.
 1. The bottom green function depicts $3N^2$.
 1. The orange shaded area representing the range between the top and bottom functions.
 
-This graph provides a visual demonstration of the big-theta definition. We can say that the function $40 sin(N) + 4N^2$ _is in_ $\Theta(N^2)$ because because it is bounded below by the green function $3N^2$ for $k_1 \geq 6$ and bounded above by the blue function $5N^2$ for $k_2 \geq 6$.
+This graph provides a visual demonstration of the big-theta definition. We can say that the function $40 \sin(N) + 4N^2$ _is in_ $\Theta(N^2)$ because because it is bounded below by the green function $3N^2$ for $k_1 \geq 6$ and bounded above by the blue function $5N^2$ for $k_2 \geq 6$.
 
 The red function is only "squeezed" between the blue and green functions for roughly $N \geq 6$. This is why big-theta is an _asymptotic notation_: its logic applies to all values of $N$ greater than some initial $N_0$. When we make a claim about asymptotic runtime, we must make sure that our analysis holds true for all possible "large inputs" $N$.
 
