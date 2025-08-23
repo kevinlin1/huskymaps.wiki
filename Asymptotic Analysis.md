@@ -1,4 +1,4 @@
-In your previous programming experience, we focused on **correctness** and **maintainability**---code that produces the expected output given a particular input, and code that is easy to improve or extend in the future. But, as we'll see throughout this course, it's also important that we design programs with a focus on **efficiency** too.
+In your previous programming experience, we focused on **correctness** and **maintainability**: code that produces the expected output given a particular input, and code that is easy to improve or extend in the future. But, as we'll see throughout this course, it's also important that we design programs with a focus on **efficiency** too.
 
 **Experimental runtime analysis** is a method for empirically measuring how long a _program_ takes to run by recording exactly how long it takes to run on different inputs. Experimental analysis is particularly helpful for identifying and addressing performance issues by indicating exactly which operations are contributing to high runtime. This data can be used to create graphs that plot the runtime as the input to the program grows larger and larger.
 
@@ -61,7 +61,7 @@ The runtime of many algorithms is greatly affected by the size of the input. A s
 
 But we also know that the runtime depends on other factors such as the relationship between the `target` and the numbers in the `A`. **Case analysis** is a way to account for variation in the model based on interactions between other factors besides the asymptotic variable.
 
-- The **best case** occurs when the `target` is the same as the `A[0]`---even when the array is very large.
+- The **best case** occurs when the `target` is the same as the `A[0]` even when the array is very large.
 - The **worst case** occurs when the `target` is the same as the last element in the `A` or not even in the `A` at all.
 
 All other factors not covered by the asymptotic variable are considered in case analysis. In this course, we'll focus only on the best and worst case: take all the remaining factors that you have at your disposal and choose a situation that produces the fastest (best case) or the slowest (worst case) runtime.
