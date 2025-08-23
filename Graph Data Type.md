@@ -48,9 +48,7 @@ In addition to edges being weighted or unweighted, there are two further categor
 
 ## Undirected graph ADT
 
-An **undirected graph** (or simply "graph" without any qualifiers) is an abstract data type that contains zero or more vertices and zero or more _undirected edges_ between pairs of vertices. The following slide Robert Sedgewick and Kevin Wayne[^1] describes some undirected graph terminology.
-
-[^1]: Robert Sedgewick and Kevin Wayne. 2020. [Graphs and Digraphs](https://www.cs.princeton.edu/courses/archive/fall20/cos226/lectures/4GraphsDigraphsI.pdf).
+An **undirected graph** (or simply "graph" without any qualifiers) is an abstract data type that contains zero or more vertices and zero or more _undirected edges_ between pairs of vertices. The following slides (from [Graphs and Digraphs](https://www.cs.princeton.edu/courses/archive/fall20/cos226/lectures/4GraphsDigraphsI.pdf) by Robert Sedgewick and Kevin Wayne) describes some undirected graph terminology.
 
 ![Undirected graph terminology](undirected-graph.webp)
 
@@ -74,12 +72,11 @@ public interface UndirectedGraph<V> {
 
 ## Directed graph ADT
 
-A **directed graph** (or "digraph") is an abstract data type that contains zero or more vertices and zero or more _directed edges_ between pairs of vertices. The following slide[^1] describes some directed graph terminology.
+A **directed graph** (or "digraph") is an abstract data type that contains zero or more vertices and zero or more _directed edges_ between pairs of vertices. The following slide describes some directed graph terminology.
 
 ![Directed graph terminology](directed-graph.webp)
 
-{: .hint }
-Although parallel (duplicate) edges are not allowed, a directed graph can have edges in both directions between each pair of nodes. In the example above, note there are edges (2, 3) and (3, 2), as well as edges (6, 8) and (8, 6). These two pairs of edges allow for movement in both directions.
+Although parallel (duplicate) edges are not allowed, a directed graph can have edges in both directions between each pair of nodes. In the example above, note there are edges $(2, 3)$ and $(3, 2)$, as well as edges $(6, 8)$ and $(8, 6)$. These two pairs of edges allow for movement in both directions.
 
 - A **directed path** is a sequence of vertices connected by _directed edges_ with no repeated edges.
 - Vertex $w$ is **reachable** from vertex $v$ if there is a directed path from $v$ to $w$.
@@ -140,7 +137,7 @@ In the `addEdge` method, add another edge to the `neighbors` map in the reverse 
 > [!note]
 > The `MapGraph` class doesn't provide methods for adding a single vertex or getting a list of all the vertices or all the edges. These aren't necessary for Husky Maps. But in other situations, you might like having these methods that provide different functionality. The Java developers did not provide a standard Graph interface like they did for `List`, `Set`, or `Map` because graphs are often custom-designed for specific problems. What works for Husky Maps might not work well for other graph problems.
 
-We'll often visualize adjacency lists by drawing the `neighbors` map as an array associating each vertex with a linked list representing its neighbors. The following graph visualization[^1] on the left matches with the data structure visualization on the right, with the edge $(6, 9)$ marked red in both the left and the right side.
+We'll often visualize adjacency lists by drawing the `neighbors` map as an array associating each vertex with a linked list representing its neighbors. The following graph visualization on the left matches with the data structure visualization on the right, with the edge $(6, 9)$ marked red in both the left and the right side.
 
 ![Adjacency lists representation](adjacency-lists.webp)
 
