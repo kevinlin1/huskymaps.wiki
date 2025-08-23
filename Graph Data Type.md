@@ -46,7 +46,7 @@ Given a vertex, its edges lead to **neighboring** (or **adjacent**) vertices. In
 
 In addition to edges being weighted or unweighted, there are two further categorizations for edges. An **undirected edge** represents a pairwise connection between vertices allowing movement in both directions (like a two-way street). A **directed edge** represents a pairwise connection between vertices allowing movement in a single direction (like a one-way street) and visualized as an arrow rather than a plain line.
 
-## Undirected graph abstract data type
+## Undirected graph ADT
 
 An **undirected graph** (or simply "graph" without any qualifiers) is an abstract data type that contains zero or more vertices and zero or more _undirected edges_ between pairs of vertices. The following slide Robert Sedgewick and Kevin Wayne[^1] describes some undirected graph terminology.
 
@@ -72,7 +72,7 @@ public interface UndirectedGraph<V> {
 }
 ```
 
-## Directed graph abstract data type
+## Directed graph ADT
 
 A **directed graph** (or "digraph") is an abstract data type that contains zero or more vertices and zero or more _directed edges_ between pairs of vertices. The following slide[^1] describes some directed graph terminology.
 
