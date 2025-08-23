@@ -67,7 +67,7 @@ How do we implement `DisjointSets`?
 > [!important]
 > Review the [**Union-Find**](https://www.cs.princeton.edu/courses/archive/spring23/cos226/lectures/15UnionFind.pdf) slides.
 >
-> Then, review the [**Quick-Union Demo**](https://www.cs.princeton.edu/courses/archive/spring23/cos226/demos/15DemoQuickUnion/index.html) and finally the [**Weighted Quick-Union**](https://www.cs.princeton.edu/courses/archive/spring23/cos226/demos/15DemoWeightedQuickUnion/index.html)
+> Then, review the [**Quick-Union Demo**](https://www.cs.princeton.edu/courses/archive/spring23/cos226/demos/15DemoQuickUnion/index.html) and finally the [**Weighted Quick-Union**](https://www.cs.princeton.edu/courses/archive/spring23/cos226/demos/15DemoWeightedQuickUnion/index.html) slides.
 
 <details>
 <summary><strong>What are the three implementations and their general characteristics?</strong></summary>
