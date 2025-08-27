@@ -1,8 +1,8 @@
 > [!note]
 > **Objectives**
-> 1. Identify element promotions during the 2-3 tree insertion process.
-> 1. Identify an insertion order that will increase the height of a 2-3 tree.
-> 1. Analyze the best-case and worst-case height of a 2-3 tree.
+> 1. Identify element promotions during the 2–3 tree insertion process.
+> 1. Identify an insertion order that will increase the height of a 2–3 tree.
+> 1. Analyze the best-case and worst-case height of a 2–3 tree.
 >
 > **Code**: [BTree.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/BTree.java)
 
