@@ -1,3 +1,11 @@
+> [!note]
+> **Objectives**
+> 1. Explain and trace hash table algorithms such as insertion and search.
+> 1. Evaluate how a hash table will behave in response to a given data type.
+> 1. Analyze the runtime of a hash table with a given bucket data structure.
+>
+> **Code**: [SeparateChainingHashST.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/SeparateChainingHashST.java)
+
 Java's `TreeSet` and `TreeMap` classes are implemented using red-black trees that guarantee logarithmic time for most individual element operations. This is a massive improvement over sequential search: a balanced search tree containing over 1 million elements has a height on the order of about 20!
 
 But it turns out that we can do even better by studying Java's `HashSet` and `HashMap` classes, which are implemented using hash tables. Under certain conditions, hash tables can have **constant time** for most individual element operations—regardless of whether your hash table contains 1 million, 1 billion, 1 trillion, or even more elements.

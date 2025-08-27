@@ -1,3 +1,11 @@
+> [!note]
+> **Objectives**
+> 1. Trace Prim's algorithm to find a minimum spanning tree in a graph.
+> 1. Compare and contrast Prim's algorithm and breadth-first search.
+> 1. Apply the super-source node pattern to simplify graph problems.
+>
+> **Code**: [PrimMST.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/PrimMST.java), [KruskalMST.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/KruskalMST.java)
+
 The **minimum spanning tree** (MST) problem is about finding a spanning tree of minimum total weight in a _connected and weighted undirected graph_. In graph theory, a **tree** is a selection of vertices and edges in an undirected graph where there is only a single path between any two vertices. A **spanning tree** is a tree that connects all the vertices in an undirected graph. Watch the complete video.
 
 [![Minimum spanning tree video screencapture](https://img.youtube.com/vi_webp/czV7-J9x4wc/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/czV7-J9x4wc)

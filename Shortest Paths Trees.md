@@ -1,3 +1,11 @@
+> [!note]
+> **Objectives**
+> 1. Trace Dijkstra's algorithm for shortest paths trees.
+> 1. Explain why Dijkstra's algorithm might not work with negative edge weights.
+> 1. Explain the runtime for Dijkstra's algorithm in terms of priority queue operations.
+>
+> **Code**: [DijkstraSP.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/DijkstraSP.java)
+
 Breadth-first search (BFS) can be used to solve the **unweighted shortest paths problem**, of which we've studied 3 variations:
 
 1. **Single-pair shortest paths**: Given a source vertex $s$ and target $t$, what is the shortest path from $s$ to $t$?

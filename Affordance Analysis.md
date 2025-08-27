@@ -1,3 +1,9 @@
+> [!note]
+> **Objectives**
+> 1. Describe how abstractions can embody values and structure social relations.
+> 1. Identify the affordances of a program abstraction such as a class or interface.
+> 1. Evaluate affordances by applying the 3 value-sensitive design principles.
+
 Asymptotic analysis can evaluate the efficiency of a data type by producing a (1) _predictive_ and (2) _easy-to-compare_ description of the running time. But the study of **graph data structures and graph algorithms** (up next) will require us to engage with questions of how we represent real-world data and problems. Runtime analysis will remain an important tool, but we also need analytical methods and design methods that are attuned to the complexity of the real world.
 
 **Affordance analysis** is an analytical method that emphasizes the actions and outcomes that an abstraction makes more likely (affordances), and then evaluates the effects of these affordances on people and social relations. **Affordances** are properties of objects that make specific outcomes _more likely_ through the possible actions that it presents to users. In the context of designed physical objects, for example, a screwdriver _affords_ turning screws (what it was designed for) but also affords other uses like digging narrow holes for planting seeds. Likewise, **disaffordances** are properties that make certain outcomes _less likely_ through the possible actions that it presents to users. A screwdriver _disaffords_ ladling soup.

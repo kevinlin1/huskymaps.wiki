@@ -1,3 +1,11 @@
+> [!note]
+> **Objectives**
+> 1. Describe the problem of sorting, ordering relations, and stability.
+> 1. Trace each iteration of selection sort and insertion sort.
+> 1. Identify a run of selection sort and insertion sort on an array.
+>
+> **Code**: [Insertion.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/Insertion.java), [Selection.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/Selection.java)
+
 There are different ways to find duplicates in an array. `dup1` represents one way to solve the problem: exhaustively check all possible pairs of elements and return whether a duplicate exists among them. In the worst case, `dup1` required quadratic time to return an answer.
 
 How long might a quadratic time algorithm need to run?

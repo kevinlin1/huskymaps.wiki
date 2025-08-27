@@ -1,3 +1,11 @@
+> [!note]
+> **Objectives**
+> 1. Identify element promotions during the 2-3 tree insertion process.
+> 1. Identify an insertion order that will increase the height of a 2-3 tree.
+> 1. Analyze the best-case and worst-case height of a 2-3 tree.
+>
+> **Code**: [BTree.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/BTree.java)
+
 Binary search trees aimed to address the linear-time worst case for adding or removing elements from a sorted array set. Yet we now know that binary search trees not only fail to improve on this worst case runtime, but can also degrade performance on methods like `contains` that were much faster when we performed a binary search on a sorted array. Watch the following video through to the end.
 
 [![Binary search tree analysis video screencapture](https://img.youtube.com/vi_webp/yz850zzjrHQ/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/yz850zzjrHQ?start=220)

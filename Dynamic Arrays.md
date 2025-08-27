@@ -1,3 +1,10 @@
+> [!note]
+> **Objectives**
+> 1. Explain the difference between an array and a resizing array list.
+> 1. Compare and contrast at least two ways to implement a resizing array list.
+>
+> **Code**: [ResizingArrayStack.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/ResizingArrayStack.java)
+
 `ArrayList` is the first of many Java collections that we'll learn about in this course. A **collection** is an object that represents a group of zero or more objects called **elements**. In Java, lists, sets, and maps are examples of commonly-used collections.
 
 Let's examine two approaches to implement `ArrayList`. Consider the following code that shows us how an `ArrayList` changes over time as we add numbers to it.
@@ -104,3 +111,5 @@ This approach avoids creating a new array each time we need to add an element, t
 
 In this second approach, the `elementData` is no longer exactly what the client sees, so the length of `elementData` is not the same as the size of the list. Instead, the `elementData` array will usually contain a lot of empty spaces that won't be filled until the client adds elements to the list.
 </details>
+
+https://github.com/kevin-wayne/algs4/blob/72e4012248af7d265ce1f7a1723c691f6f0db50b/src/main/java/edu/princeton/cs/algs4/ResizingArrayStack.java#L22-L169

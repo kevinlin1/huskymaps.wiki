@@ -1,3 +1,11 @@
+> [!note]
+> **Objectives**
+> 1. Trace Kruskal's algorithm to find a minimum spanning tree in a graph.
+> 1. Compare Kruskal's algorithm runtime on different disjoint sets implementations.
+> 1. Describe opportunities to improve algorithm efficiency by identifying bottlenecks.
+>
+> **Code**: [QuickFindUF.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/QuickFindUF.java), [QuickUnionUF.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/QuickUnionUF.java), [WeightedQuickUnionUF.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/WeightedQuickUnionUF.java)
+
 Prim's uses the same graph algorithm design pattern as breadth-first search (BFS) and Dijkstra's algorithm. All three algorithms:
 
 - use a queue or a priority queue to determine the next vertex to visit,

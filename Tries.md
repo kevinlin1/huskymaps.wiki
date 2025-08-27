@@ -1,3 +1,11 @@
+> [!note]
+> **Objectives**
+> 1. Identify how the properties of sorting algorithms inform trie invariants.
+> 1. Trace the search and insertion procedures in a TST and a trie.
+> 1. Explain the TST and trie collection and traversal algorithms.
+>
+> **Code**: [TrieST.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/TrieST.java), [TST.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/TST.java)
+
 The **trie** (pronounced "try") data structure is a specialized tree designed for storing string data by subdividing strings into individual characters. Whereas each node in a binary search tree represents an entire element, each node in a trie represents a single character within a string. To indicate that a node represents a complete word, we often use a boolean field known as `isTerm` that is true when we have reached the end of a key.
 
 > [!important]

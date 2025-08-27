@@ -1,3 +1,11 @@
+> [!note]
+> **Objectives**
+> 1. Compare comparison sorting algorithms on efficiency and stability.
+> 1. Given the runtime of a partitioning algorithm, describe the runtime of quicksort.
+> 1. Describe the search trees analogies for quicksort algorithms.
+>
+> **Code**: [Quick.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/Quick.java)
+
 One-to-one correspondence not only inspires new ideas for data structures, but also new ideas for algorithms too. In our study of sorting algorithms, we learned that a sorting algorithm is considered **stable** if it preserves the original order of equivalent keys. Which sorting algorithms does Java use when you call `Arrays.sort`? It depends on whether we need stability.
 
 - When sorting an array of objects (like emails), Java uses a sorting algorithm called **Timsort**, which is based on merge sort and has the same linearithmic worst-case runtime as merge sort.

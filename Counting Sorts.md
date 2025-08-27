@@ -1,3 +1,11 @@
+> [!note]
+> **Objectives**
+> 1. Explain the worst-case lower bound for comparison sorting.
+> 1. Describe counting sort, MSD radix sort, and LSD radix sort.
+> 1. Explain how the subsort is used in MSD and LSD radix sort.
+>
+> **Code**: [MSD.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/MSD.java), [LSD.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/LSD.java)
+
 In practice, Java's system sorts like Timsort and dual-pivot quicksort have a linearithmic order of growth. Is it possible to sort in faster than worst case $\Theta(N \log N)$ time? In the best case, we know that sorting algorithms like insertion sort can confirm that an already-sorted array is indeed sorted in linear time. But can we design a sorting algorithm that runs in linear time _in the worst case_?
 
 ## Sorting decision tree

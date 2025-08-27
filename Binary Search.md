@@ -1,3 +1,10 @@
+> [!note]
+> **Objectives**
+> 1. Identify a logarithmic sequence.
+> 1. Analyze the runtime of a recursive algorithm using recurrences.
+>
+> **Code**: [BinarySearch.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/BinarySearch.java)
+
 **Sequential search** returns the index of an element in an array in worst case linear time by scanning across the array and comparing each element to the target. Although linear time algorithms are much more efficient than quadratic time algorithms, there are many situations where we need to make a large number of searches on a large amount of data. A linear time algorithm like worst case sequential search might have the following real-world runtimes.
 
 - When $N$ = 1 million, about 1 second.

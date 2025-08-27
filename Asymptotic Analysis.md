@@ -1,3 +1,9 @@
+> [!note]
+> **Objectives**
+> 1. Compare and contrast runtime analysis, asymptotic analysis, and case analysis.
+> 1. Analyze the order of growth of a function as constant, linear, or quadratic.
+> 1. Identify big-theta asymptotic notation for the order of growth of a function.
+
 In your previous programming experience, we focused on **correctness** and **maintainability**: code that produces the expected output given a particular input, and code that is easy to improve or extend in the future. But, as we'll see throughout this course, it's also important that we design programs with a focus on **efficiency** too.
 
 **Experimental runtime analysis** is a method for empirically measuring how long a _program_ takes to run by recording exactly how long it takes to run on different inputs. Experimental analysis is particularly helpful for identifying and addressing performance issues by indicating exactly which operations are contributing to high runtime. This data can be used to create graphs that plot the runtime as the input to the program grows larger and larger.

@@ -1,3 +1,9 @@
+> [!note]
+> **Objectives**
+> 1. Identify whether a recursive algorithm can be rewritten using DP.
+> 1. Explain how unique paths can be counted using recursion and DP.
+> 1. Explain how a min-cost seam can be found using recursion and DP.
+
 Graph data structures (like adjacency lists) and graph algorithms (like Dijkstra's algorithm) provided _reusable_ abstractions for addressing many kinds of problems. But it's often the case that reusable solutions are not the most efficient solutions. If we choose to solve seam finding problems using shortest paths algorithms, then we will be limited by our most efficient algorithms for shortest paths problem like Dijkstra's algorithm.
 
 How else might we design a solution for seam finding without relying on the shortest paths problem? Algorithm design paradigms like **dynamic programming** can help us develop more efficient solutions when greater efficiency is necessary.

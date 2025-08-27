@@ -1,3 +1,10 @@
+> [!note]
+> **Objectives**
+> 1. Apply the DFS algorithm to create a topological sorted order of vertices.
+> 1. Explain the benefit of using the topological sorting DAG shortest paths algorithm.
+>
+> **Code**: [Topological.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/Topological.java)
+
 Dijkstra's algorithm is the most well-known algorithm for finding a shortest paths tree in a weighted graph, but it's not the only algorithm. There are several others that address various shortcomings of Dijkstra's algorithm, including the [topological sorting DAG shortest paths algorithm](https://en.wikipedia.org/wiki/Topological_sorting#Application_to_shortest_path_finding). There's unfortunately no commonly-accepted shorter name for it.
 
 A **topological sorting** of a **directed acyclic graph** (DAG) orders all the vertices in a certain way as to ensure all prerequisites for a vertex $v$ are examined before examining vertex $v$. The goal of this algorithm is to address the issue with finding shortest paths in a DAG with hidden, negative-weight shortcuts. Watch the following video through the 6:33 mark.

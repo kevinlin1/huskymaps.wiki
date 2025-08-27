@@ -1,3 +1,10 @@
+> [!note]
+> **Objectives**
+> 1. Explain the performance problem with `ArrayList.remove`.
+> 1. Explain the role of encapsulation in both linked lists and resizing array lists.
+>
+> **Code**: [LinkedStack.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/LinkedStack.java), [LinkedQueue.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/LinkedQueue.java)
+
 Dynamic arrays aren't the only way to implement lists. In fact, for some methods, they can actually be quite slow. Lists not only allow adding elements, but also removing elements by a given index. How might we implement the `remove(int index)` method for the above `ArrayList` class?
 
 ```java

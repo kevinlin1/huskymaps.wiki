@@ -1,3 +1,11 @@
+> [!note]
+> **Objectives**
+> 1. Identify the features and representation for an example graph or graph problem.
+> 1. Analyze the runtime of a graph representation in terms of vertices and edges.
+> 1. Analyze the affordances of a graph interface or method for a particular problem.
+>
+> **Code**: [Graph.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/Graph.java), [Digraph.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/Digraph.java)
+
 All the data structures we've studied so far organize elements according to the properties of data in order to implement abstract data types like sets, maps, and priority queues. Clients (users) of data structures treat them as **abstractions** that they can use without knowing about the implementation details. In fact, the client can't assume any particular implementation because they're writing their code against more generic interfaces like `Set`, `Map`, or `MinPQ`.
 
 **Graphs**, however, represent a totally different kind of abstract data type with different goals. Rather than focus on enabling efficient access to data, graphs focus on representing client-defined relationships between data. Watch the following video through the end.

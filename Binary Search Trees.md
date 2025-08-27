@@ -1,3 +1,11 @@
+> [!note]
+> **Objectives**
+> 1. Identify how the properties of sorting algorithms inform BST invariants.
+> 1. Identify a best/worst-case height BST insertion order for given elements.
+> 1. Trace the search and insertion procedures in a BST.
+>
+> **Code**: [BST.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/BST.java)
+
 A sorted array enables logarithmic-time algorithms like binary search. To determine if a certain element is in a sorted array containing 100,000,000 elements, binary search only needed about 27 comparisons! The combination of **sorting algorithms** and **searching algorithms** can enable efficient features like autocomplete that shape how people make sense of the world.
 
 Let's say we wanted to implement the autocomplete feature in Husky Maps. One approach is to implement a `BinarySearchAutocomplete` data type where potential search results are added to their proper position in a sorted array. The `allMatches` method, which should return all the elements that start with the given prefix, can be efficiently implemented with the help of binary search: we use it to find the first matching term in the sorted array and then iterate to the right to collect the all the remaining prefix-matching terms.

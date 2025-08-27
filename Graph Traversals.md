@@ -1,3 +1,11 @@
+> [!note]
+> **Objectives**
+> 1. Trace and explain each data structure in BFS and DFS graph traversal.
+> 1. Analyze the runtime of a graph algorithm in terms of vertices and edges.
+> 1. Define an appropriate graph abstraction for a given image processing problem.
+>
+> **Code**: [BreadthFirstPaths.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/BreadthFirstPaths.java), [DepthFirstPaths.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/DepthFirstPaths.java)
+
 How do we use a graph to solve problems like computing navigation directions? We need a way to **traverse** a graph or explore all of its data. To traverse a tree, we can start from the overall root and recursively work our way down. To traverse a hash table, we can start from bucket index 0 and iterate over all the separate chains. But where do we start a graph traversal? Watch the complete video.
 
 [![Graph Traversals video screencapture](https://img.youtube.com/vi_webp/k8R1piQ0h7g/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/k8R1piQ0h7g)

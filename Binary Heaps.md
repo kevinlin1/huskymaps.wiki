@@ -1,3 +1,11 @@
+> [!note]
+> **Objectives**
+> 1. Apply sink/swim operations to trace heap element insertion and removal.
+> 1. Identify possible binary heap indices for the n-th smallest value.
+> 1. Given an array index, find the parent, left child, and right child indexes.
+>
+> **Code**: [MinPQ.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/MinPQ.java)
+
 Compared to binary search trees, 2-3 trees and left-leaning red-black trees provided two solutions to avoiding worst case height. But neither a 2-3 tree nor a left-leaning red-black tree maintain a _perfectly-balanced binary search tree_. A 2-3 tree maintains perfect balance, but needs 3-child nodes. A left-leaning red-black tree is a binary search tree, but it doesn't maintain perfect balance: in the worst case, the left side can be up to double the height of the right side.
 
 How do we even define _perfect balance_? One definition is _completeness_: a **complete tree** is a tree where every level, except possibly the last level, is completely filled; if the last level is not completely filled, all nodes must be as far left as possible. It's not easy maintaining a **complete binary search tree**: a tree that simultaneously satisfies all three of the definitions for _complete tree_, _binary tree_, and _search tree_. Of the tree data structures that we've studied, our best approaches only satisfy two out of three properties:
