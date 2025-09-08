@@ -111,5 +111,3 @@ This approach avoids creating a new array each time we need to add an element, t
 
 In this second approach, the `elementData` is no longer exactly what the client sees, so the length of `elementData` is not the same as the size of the list. Instead, the `elementData` array will usually contain a lot of empty spaces that won't be filled until the client adds elements to the list.
 </details>
-
-https://github.com/kevin-wayne/algs4/blob/72e4012248af7d265ce1f7a1723c691f6f0db50b/src/main/java/edu/princeton/cs/algs4/ResizingArrayStack.java#L22-L169
