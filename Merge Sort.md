@@ -4,6 +4,8 @@
 > 1. Identify a run of merge sort on an array.
 >
 > **Code**: [Merge.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/Merge.java)
+>
+> **Cool**: Nonverbal instructions for [Merge Sort](https://idea-instructions.com/merge-sort/)
 
 Both selection sort and insertion sort have worst case quadratic order of growth, and relied on iterative improvement where a _sorted elements_ portion was maintained at the front of the sequence at all times. **Merge sort** represents a different approach to sorting based on the idea of recursion.
 

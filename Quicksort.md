@@ -5,6 +5,8 @@
 > 1. Describe the search trees analogies for quicksort algorithms.
 >
 > **Code**: [Quick.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/Quick.java)
+>
+> **Cool**: Nonverbal instructions for [Quicksort](https://idea-instructions.com/quick-sort/)
 
 One-to-one correspondence not only inspires new ideas for data structures, but also new ideas for algorithms too. In our study of sorting algorithms, we learned that a sorting algorithm is considered **stable** if it preserves the original order of equivalent keys. Which sorting algorithms does Java use when you call `Arrays.sort`? It depends on whether we need stability.
 

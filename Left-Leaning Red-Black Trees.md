@@ -5,6 +5,8 @@
 > 1. Using 1-1 correspondence, give the LLRB tree for a series of insertions.
 >
 > **Code**: [RedBlackBST.java](https://github.com/kevin-wayne/algs4/blob/master/src/main/java/edu/princeton/cs/algs4/RedBlackBST.java)
+>
+> **Cool**: Nonverbal instructions for another type of balanced binary search tree, the [AVL Tree](https://idea-instructions.com/avl-tree/)
 
 Although 2–3 trees addressed the worst-case runtime problem with binary search trees by overstuffing and splitting nodes, they are rarely used in the real world. Overstuffing and splitting nodes involves constructing many 2-nodes and 3-nodes, which is not only complicated to design and implement, but also incurs a significant runtime cost since new nodes are constantly created or removed from a 2–3 tree. While this doesn't affect the asymptotic analysis, it can be noticeable in experimental analysis.
 
