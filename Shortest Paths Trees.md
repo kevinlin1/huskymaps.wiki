@@ -12,7 +12,7 @@ Breadth-first search (BFS) can be used to solve the **unweighted shortest paths 
 1. **Single-source shortest paths**: Given a source vertex $s$ what are the shortest paths from $s$ to all vertices in the graph?
 1. **Multiple-source shortest paths**: Given a set of source vertices $s$, what are the shortest paths from any vertex in $s$ to all vertices in the graph?
 
-In the context of BFS and unweighted shortest paths, the metric by which we define "shortest" is the number of edges on the path. But, in Husky Maps, we need a metric that is sensitive to the fact that road segments are not all the same length: the weight of an edge represents the physical distance of a road segment. Longer road segments have larger weights than shorter road segments. We call this the **weighted shortest paths problem**: for the single pair variant, given a source vertex $s$ and target vertex $t$ what is the shortest path from $s$ to $t$ minimizing the _sum total weight of edges_?
+In the context of BFS and unweighted shortest paths, the metric by which we define "shortest" is the number of edges on the path. But, in Husky Maps, we need a metric that is sensitive to the fact that road segments are not all the same length: the weight of an edge represents the physical distance of a road segment. Longer road segments have larger weights than shorter road segments. We call this the **weighted shortest paths problem**: for the single pair variant, given a source vertex $s$ and target vertex $t$ what is the shortest path from $s$ to $t$ minimizing the _sum total weight of edges_? Watch the following video through the 11:20 mark.
 
 [![Weighted shortest paths problem video screencapture](https://img.youtube.com/vi_webp/Qf8cBml2R2s/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/Qf8cBml2R2s?start=473&end=680)
 
@@ -81,6 +81,8 @@ public class DijkstraSolver<V> implements ShortestPathSolver<V> {
     }
 }
 ```
+
+Watch the following video through the 2:11 mark.
 
 [![Dijkstra's algorithm video screencapture](https://img.youtube.com/vi_webp/_lHSawdgXpI/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/_lHSawdgXpI?start=18&end=131)
 
