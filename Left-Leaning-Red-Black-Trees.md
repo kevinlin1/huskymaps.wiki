@@ -67,7 +67,10 @@ This red edge makes it easy to convert between a LLRB tree to its _corresponding
 - **No node has two red edges connected to it** because 2–3 trees only allow 2-nodes and 3-nodes.
 - **Every root-to-null path has the same number of black edges** because all 2–3 tree leaf nodes are the same depth from the root.
 
-## What would a 2–3 tree do?
+## Optional: What would a 2–3 tree do?
+
+> [!note]
+> We'll practice the following principle in class, so the remainder of this lesson is not required.
 
 One-to-one correspondence enables a powerful way of thinking about LLRB tree operations. In any situation, we can always ask: **What would a 2–3 tree do?** Watch the complete video.
 
