@@ -40,23 +40,15 @@ Data is a key part of affordance analysis. But you might have noticed that your 
 - When verifying the correctness of your programs, we write code that generates random data or reads an example dataset without explanation about the data, who or what it aims to represent, and why the data was chosen.
 - When analyzing the running time of your programs, data matters to the extent that it helps us in case analysis, asymptotic analysis, or experimental analysis. Data is reduced to variables like $N$ or abstract inputs.
 
-**To evaluate affordances, consider how each affordance interacts with the world in data and problems.** One framework for evaluating affordances is [**value-sensitive design**](https://vsdesign.org/vsd/) (VSD), a "theory and method that accounts for human values in a principled and structured manner throughout the design process."
+**To evaluate affordances, consider how each affordance interacts with the world in data and problems.** One framework for evaluating affordances is [**value-sensitive design**](https://vsdesign.org/vsd/) (VSD), a "theory and method that accounts for human values in a principled and structured manner throughout the design process." For example, we can consider:
 
-Technologies that benefit some people can harm others. Batya Friedman, a Professor in the iSchool and one of the inventors of the method, surfaces this in a value scenario for *SafetyNet*, an imaginary service that helps people avoid "unsafe" areas. Watch the following video through the 21:27 mark.
+1. foregrounding **human values**, or what is important to people in their lives;
+1. the impacts of **pervasive uptake** of a technology;
+1. identifying **direct and indirect stakeholders**: people with concern or interest in the technology.
 
-[![Value sensitive design video screencapture](https://img.youtube.com/vi_webp/6HPgN050DIw/sddefault.webp)](https://www.youtube-nocookie.com/embed/6HPgN050DIw?start=1897&end2127)
-
-This _SafetyNet_ value scenario imagines what the future could hold for different peoples and how the introduction of a technology changes how people behave. Batya's value scenario highlights several different perspectives in evaluating a system by:
-
-1. foregrounding **human values** (what is important to people in their lives),
-1. considering the impacts of **pervasive uptake** (adoption, usage) of a technology,
-1. and identifying **direct and indirect stakeholders** (people with concern or interest).
-
-What kinds of human values could we consider? Batya suggests, as a starting point: privacy, trust, security, safety, community, freedom from bias, autonomy, identity, ownership, freedom of expression, dignity, calmness, compassion, respect, peace, wildness, sustainability, healing.
+What kinds of human values could we consider? As a starting point, consider privacy, trust, security, safety, community, freedom from bias, autonomy, identity, ownership, freedom of expression, dignity, calmness, compassion, respect, peace, wildness, sustainability, healing.
 
 ## Evaluate affordances
-
-Whereas Batya's _SafetyNet_ value scenario focuses more on the large-scale overall product design, in this class, we focus on the details of how programs are implemented. As designers and implementers of interfaces, we might wonder about our responsibility in thinking through social implications.
 
 Earlier, we identified that in the `Autocomplete` interface, the `allMatches` method returns a list of all terms that match the given prefix. Note that the method does not guarantee any particular order of results.
 
