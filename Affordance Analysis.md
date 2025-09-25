@@ -33,7 +33,7 @@ Elements are rearranged according to an ordering relation defined by the `compar
 > [!note]
 > A Science and Technology Studies (STS) perspective might even suggest that sorting in and of itself—before any specific examples are introduced—is value-laden because sorting implies a way to order items on a line. Implementing `compareTo` is like assigning student grades: it takes all the complex dimensions of a human being and reduces them to a number that can be compared against other peoples' numbers. Using a sorting algorithm _requires_ a programmer to select the aspects of an object that are most desirable for the task. This raises questions about the role of programmers as people who decide what matters in the world through their modeling decisions.
 
-## Value-sensitive design
+## Evaluate affordances
 
 Data is a key part of affordance analysis. But you might have noticed that your computing education rarely actually considers data on its own merit:
 
@@ -48,19 +48,23 @@ Data is a key part of affordance analysis. But you might have noticed that your 
 
 What kinds of human values could we consider? As a starting point, consider privacy, trust, security, safety, community, freedom from bias, autonomy, identity, ownership, freedom of expression, dignity, calmness, compassion, respect, peace, wildness, sustainability, healing.
 
-## Evaluate affordances
+## Assembling an affordance analysis
 
-Earlier, we identified that in the `Autocomplete` interface, the `allMatches` method returns a list of all terms that match the given prefix. Note that the method does not guarantee any particular order of results.
+In the `Autocomplete` interface, we might identify the affordances of the `allMatches` method: it returns a list of all terms that exactly match the given prefix. The method does not guarantee any particular order of results.
 
 ```java
 List<CharSequence> allMatches(CharSequence prefix)
 ```
 
-How might we evaluate autocomplete in Husky Maps using the value-sensitive design perspectives?
+<details>
+<summary><strong>Evaluate the affordances of this <code>Autocomplete.allMatches</code> method.</strong></summary>
 
-- Consider **human values**. The list of results produced by autocomplete provides users with everything that matches their search query. But the `Autocomplete` interface does not personalize these results at all: given a search query, everyone sees the same results. There is no parameter or field for storing the personalization information. Results could be more helpful if they were tuned to your profile.
-- Consider **pervasive uptake**. When everyone sees the same results, there can be material impacts if money and attention is directed in ways that reinforce existing social inequities. If everyone follows the same first-few suggestions, then we drive money and attention to those few places. This can also have downstream effects on public policy if it changes our perceptions of what we think of as important or valuable places. For example, public spaces like parks might lose our attention (and, therefore, public funding) if our app never recommended them.
-- Consider **direct and indirect stakeholders**. Where does our data come from? Which places (including businesses) are more represented in the data? Who does the work of managing or inputting the data? Is the data on places provided by the government, by individual owners of each place, by volunteers gathering data from the world? How might people want to change how places are represented or named in the app? Who is given the right to make these decisions?
+Consider **human values**. The list of results produced by autocomplete provides users with everything that matches their search query. But the `Autocomplete` interface does not personalize these results at all: given a search query, everyone sees the same results. There is no parameter or field for storing the personalization information. Results could be more helpful if they were tuned to your profile.
+
+Consider **pervasive uptake**. When everyone sees the same results, there can be material impacts if money and attention is directed in ways that reinforce existing social inequities. If everyone follows the same first-few suggestions, then we drive money and attention to those few places. This can also have downstream effects on public policy if it changes our perceptions of what we think of as important or valuable places. For example, public spaces like parks might lose our attention (and, therefore, public funding) if our app never recommended them.
+
+Consider **direct and indirect stakeholders**. Where does our data come from? Which places (including businesses) are more represented in the data? Who does the work of managing or inputting the data? Is the data on places provided by the government, by individual owners of each place, by volunteers gathering data from the world? How might people want to change how places are represented or named in the app? Who is given the right to make these decisions?
+</details>
 
 > [!tip]
 > A key idea in this framework is the concept of **value tensions**: that human values do not exist in isolation and instead involve a balance between values that can come into tension when considering different individuals, groups, or societies. For example, personalization is not always a win. Personalization requires personal data that, in some cases, people may not actually want to disclose even if they "Agree" to the terms and conditions of using an app. And the convenience and helpfulness of personalization to the individual user can conflict with the goal of everyone receiving the same information. Hyper-personalized content feeds can lead to two people receiving drastically different information about the world.
