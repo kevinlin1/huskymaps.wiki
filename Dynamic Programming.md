@@ -52,7 +52,7 @@ Top-down dynamic programming is also known as **memoization** because it provide
 > [!note]
 > The data structure, `F`, is responsible for mapping each input to its respective result. In the case of `fib`, the input is an `int` and the result is a `long`. Because integers can be directly used as indices into an array, we chose to use a `long[]` as the data structure for caching results. But, in other programs, we may instead want to use some other kind of data structure like a `Map` to keep track of each input and result.
 
-### Bottom-up dynamic programming
+## Bottom-up dynamic programming
 
 **Bottom-up dynamic programming** is another type of dynamic programming that also uses the same data structure to store results. But bottom-up dynamic programming populates the data structure using iteration rather than recursion, requiring the algorithm designer to carefully order computations.
 
