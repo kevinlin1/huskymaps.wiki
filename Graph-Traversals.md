@@ -27,7 +27,7 @@ dfs(Graph<V> graph, V from, Set<V> visited) {
     for (Edge<V> edge : graph.neighbors(from)) {
         V to = edge.to;
         if (!visited.contains(to)) {
-            dfs(graph, to);
+            dfs(graph, to, visited);
         }
     }
 }
