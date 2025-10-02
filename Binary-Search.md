@@ -15,9 +15,9 @@
 
 Imagine how differently we would interact with technologies if search results took 100 or more seconds to process. Sorting elements is one way to enable more efficient searching.
 
-**Binary search** returns the index of an element in a _sorted array_ in worst case logarithmic time by using the sorted order to discard half the remaining elements after each comparison. Instead of checking each element one-by-one from left-to-right in the array, binary search instead starts at the middle of the current problem and compares to the middle element to decide whether the proceed left or right. Watch the video through the 10:41 mark.
+**Binary search** returns the index of an element in a _sorted array_ in worst case logarithmic time by using the sorted order to discard half the remaining elements after each comparison. Instead of checking each element one-by-one from left-to-right in the array, binary search instead starts at the middle of the current problem and compares to the middle element to decide whether the proceed left or right. Watch the video through the 3:08 mark.
 
-[![Binary search video screencapture](https://img.youtube.com/vi_webp/RfoP3xULk70/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/RfoP3xULk70?start=11&end=641)
+[![Binary search video screencapture](https://img.youtube.com/vi_webp/RfoP3xULk70/maxresdefault.webp)](https://www.youtube-nocookie.com/embed/RfoP3xULk70?start=11&end=187)
 
 ```java
 public static int binarySearch(int[] sorted, int target) {
