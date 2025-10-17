@@ -50,7 +50,7 @@ On the left side of the following picture, quicksort always chooses the leftmost
 
 ## Dual-pivot quicksort
 
-Dual-pivot quicksort chooses 2 pivots on each recursive call, just like how 3-child nodes in 2-3 trees maintain 2 keys and 3 children. If choosing 1 pivot element is like choosing 1 root element in a binary node, then choosing 2 pivot elements is like choosing 2 root elements in a 3-child node.
+Dual-pivot quicksort chooses 2 pivots on each recursive call, just like how 3-child nodes in 2–3 trees maintain 2 keys and 3 children. If choosing 1 pivot element is like choosing 1 root element in a binary node, then choosing 2 pivot elements is like choosing 2 root elements in a 3-child node.
 
 <details>
 <summary><strong>If single-pivot quicksort is like a binary search tree, what is a dual-pivot quicksort like?</strong></summary>
