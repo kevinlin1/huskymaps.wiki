@@ -10,7 +10,7 @@ This relationships suggests that _algorithmic problems_ like graph traversal can
 public interface ShortestPathSolver<V>
 public class DijkstraSolver<V> implements ShortestPathSolver<V>
 public class BellmanFordSolver<V> implements ShortestPathSolver<V>
-public class SFPASolver<V> implements ShortestPathSolver<V>
+public class SPFASolver<V> implements ShortestPathSolver<V>
 public class ToposortDAGSolver<V> implements ShortestPathSolver<V>
 ```
 
