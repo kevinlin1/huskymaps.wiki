@@ -23,7 +23,7 @@ public static long fib(int N) {
 
 We can draw a recursion tree diagram to visualize the process for computing `fib(N)`. Each node in the diagram represents a call to `fib`, starting from $F(N)$, which calls $F(N - 1)$ and $F(N - 2)$. $F(N - 1)$ then calls $F(N - 2)$ and $F(N - 3)$, and so forth. Repeated subproblems are highlighted in different colors. Ultimately, this recursive algorithm has an exponential order of growth, which makes it impractical to run on even a modest choice of `N`!
 
-![Hemachandra multiple recursion tree diagram](fib-multiple-recursion.webp)
+![Hemachandra multiple recursion tree diagram: F(n) at the top with recursive calls to F(n - 1) and F(n - 2) to the left and right, proceeding until the base case, and arrows to indicate returning from each recursive call](fib-multiple-recursion.webp)
 
 ## Top-down dynamic programming
 
