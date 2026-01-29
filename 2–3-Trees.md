@@ -18,16 +18,16 @@ Given that creating new leaves can lead to unbalanced growth, 2–3 trees avoid 
 
 The **2–3 search tree** (often shortened to just "2–3 tree") is a _self-balancing_ search tree designed to ensure a logarithmic-height tree no matter the order that elements are added to the data structure. Whereas each node in a binary search tree can only contain a single key per node, the nodes of a 2–3 tree can be either:
 
-- A **2-node** that contains exactly 1 key and 2 non-null children.
-- A **3-node** that contains exactly 2 keys and 3 non-null children.
+- A **2-node** that contains exactly 1 key and 2 children, where children are either all null or all non-null.
+- A **3-node** that contains exactly 2 keys and 3 children, where children are either all null or all non-null.
 
 <details>
-<summary><strong>If we allowed 4-nodes, how many keys and non-null children would they have?</strong></summary>
+<summary><strong>If we allowed 4-nodes, how many keys and children would they have?</strong></summary>
 
-A 2-3 tree doesn't contain 4-nodes. But if it did, it could have exactly 3 keys and 4 non-null children. The number of non-null children in each node is always one greater than the number of keys because the keys serve as dividers in the search process. For example, in binary search, the middle element exactly splits the left part from the right part. This corresponds to a 2-node: 1 key with 2 non-null children. If we have 2 keys, then we must have 3 non-null children—a 3-node! If we have 3 keys, then we must have 4 non-null children.
+A 2-3 tree doesn't contain 4-nodes. But if it did, it could have exactly 3 keys and 4 children. The number of children in each node is always one greater than the number of keys because the keys serve as dividers in the search process. For example, in binary search, the middle element exactly splits the left part from the right part.
 </details>
 
-This definition forbids nodes that have just 1 non-null child. A 2-3 tree ensures that all nodes have either 2 or 3 non-null children so that the height will always be balanced between the left and right sides for every subtree! Furthermore, because height is added evenly to all children, all leaf nodes in a 2–3 tree are the same distance from the overall root.
+This definition forbids nodes that have 1 non-null child, so 2–3 trees will always have perfect balance! In other words, because height is added evenly to all children, all leaf nodes in a 2–3 tree are the same distance from the overall root.
 
 > [!important]
 > Review the [**2–3 Tree Demo**](https://www.cs.princeton.edu/courses/archive/spring23/cos226/demos/33Demo23Tree/index.html).
