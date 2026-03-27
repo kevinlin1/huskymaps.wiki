@@ -35,7 +35,7 @@ To implement a priority queue, binary heaps maintain a **heap invariant** that d
 > [!important]
 > For simplicity, our visualizations will only show the priority value. In practice, we'll often want to have elements that are different from their priority values.
 >
-> Review the slides on how to [**Binary Min-Heap Operations**](https://docs.google.com/presentation/d/e/2PACX-1vQRrkzMd1VhDXX-EkbR1DE4um4zvpULoC0KFv0aXat7_C3_M5xxB4ENyTQSkWSVniaGWqKK08H0r4Ws/pub).
+> Review the slides on [**Binary Min-Heap Operations**](https://docs.google.com/presentation/d/e/2PACX-1vQRrkzMd1VhDXX-EkbR1DE4um4zvpULoC0KFv0aXat7_C3_M5xxB4ENyTQSkWSVniaGWqKK08H0r4Ws/pub).
 
 Implementing `peekMin` just requires returning the overall root element because the min-heap invariant ensures that the element with the minimum priority value will be stored at the very top of the tree. Implementing `removeMin`, however, requires more work to maintain the completeness property.
 
