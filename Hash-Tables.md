@@ -84,5 +84,5 @@ Separate chaining comes with a cost. The worst case runtime for adding, removing
 In general, the runtime of a separate chaining hash table is determined by a number of factors. We'll often need to ask a couple of questions about the hash function and the hash table before we can properly analyze or predict the data structure performance.
 
 - What is the hash function's likelihood of collisions?
-- What is the strategy for resizing the hash table.
-- What is the runtime for searching the bucket data structure.
+- What is the strategy for resizing the hash table?
+- What is the runtime for searching the bucket data structure?
